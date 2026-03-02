@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#000000</color>
+    <color name="primary_dark">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F8F9FA</color>
+    <color name="text_primary">#202124</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="divider">#DADCE0</color>
+    <color name="log_background">#1E1E2E</color>
+    <color name="log_text">#CDD6F4</color>
+    <color name="status_bar">#000000</color>
+</resources>
